@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KSTAR Sync",
+        "description": "Log in met het account van de KSTAR Sync-app of sync.ksdatacloud.com.",
+        "data": {
+          "username": "Gebruikersnaam of e-mail",
+          "password": "Wachtwoord"
+        }
+      },
+      "reauth_confirm": {
+        "title": "KSTAR Sync",
+        "description": "Je KSTAR-login werkt niet meer. Vul hem opnieuw in.",
+        "data": {
+          "username": "Gebruikersnaam of e-mail",
+          "password": "Wachtwoord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Gebruikersnaam of wachtwoord klopt niet.",
+      "cannot_connect": "Het KSTAR Sync-portaal is niet bereikbaar, of er is geen installatie gevonden."
+    },
+    "abort": {
+      "already_configured": "Deze KSTAR-installatie is al toegevoegd.",
+      "reauth_successful": "Login bijgewerkt.",
+      "unique_id_mismatch": "Deze login hoort bij een andere KSTAR-installatie."
+    }
+  }
+}

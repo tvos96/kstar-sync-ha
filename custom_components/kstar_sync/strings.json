@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KSTAR Sync",
+        "description": "Log in with the account you use for the KSTAR Sync app or sync.ksdatacloud.com.",
+        "data": {
+          "username": "Username or e-mail",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "KSTAR Sync",
+        "description": "Your KSTAR login no longer works. Enter it again.",
+        "data": {
+          "username": "Username or e-mail",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Username or password is incorrect.",
+      "cannot_connect": "Could not reach the KSTAR Sync portal, or no installation was found."
+    },
+    "abort": {
+      "already_configured": "This KSTAR installation is already added.",
+      "reauth_successful": "Login updated.",
+      "unique_id_mismatch": "This login belongs to a different KSTAR installation."
+    }
+  }
+}
