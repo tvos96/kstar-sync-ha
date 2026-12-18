@@ -148,6 +148,8 @@ def _energy_name(key: str) -> str:
         "Battery Discharge": "Batterij ontladen",
         "Battery Charging": "Batterij geladen",
         "Battery Discharging": "Batterij ontladen",
+        "Battery Charge Energy": "Batterij geladen",
+        "Battery Discharge Energy": "Batterij ontladen",
     }
     label = names.get(rest, rest)
     return f"{label} {period}".strip()
